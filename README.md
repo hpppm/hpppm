@@ -120,7 +120,7 @@ Was Live at **[revclear.tech](https://revclear.tech)**, with the **[source code 
 
 - **AWS**: S3, RDS, Cognito, KMS, CloudTrail, IAM, CloudWatch
 - **Cloudflare**: WAF rules, DDoS protection, SSL/TLS Full mode, DNS proxying
-- **Azure**: NSGs, virtual networks, firewalls
+- **Azure**: NSGs, virtual networks, firewalls, load balancing, Application Gateway, Traffic Manager, Network Watcher, VM scale sets, Bastion
 - Linux and Windows Server administration and hardening; Terraform (basic)
 
 </details>
@@ -173,9 +173,22 @@ Was Live at **[revclear.tech](https://revclear.tech)**, with the **[source code 
 AI agents for security automation, from instruction engineering to workflow optimization.
 
 ### ☁️ [Azure Network Security Lab](https://github.com/hpppm/lab-azure-network-security)
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square)
-
 Hands-on Azure security: NSGs, virtual networks, firewalls, and cloud-native controls.
+
+### 🌐 [Azure Application Gateway Lab](https://github.com/hpppm/lab-azure-application-gateway)
+Layer 7 load balancing with URL path-based routing to separate image and video backend pools.
+
+### 🌍 [Azure Traffic Manager Lab](https://github.com/hpppm/lab-azure-traffic-manager)
+DNS-based global routing between web apps in two regions, built with Azure CLI.
+
+### ⚖️ [Azure Cross-Region Load Balancer Lab](https://github.com/hpppm/lab-azure-cross-region-load-balancer)
+Regional load balancers with backend pools, health probes, and rules for web servers in East US 2 and West US 3.
+
+### 🔍 [Azure Network Watcher Lab](https://github.com/hpppm/lab-azure-network-watcher)
+Network troubleshooting with IP flow verify and Connection Monitor, tracing allowed and denied traffic to NSG rules.
+
+### 🖥️ [Azure VM Scale Set Lab](https://github.com/hpppm/lab-azure-vmss)
+Linux scale sets managed with Azure CLI and accessed securely through Azure Bastion.
 
 ---
 
