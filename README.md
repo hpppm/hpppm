@@ -37,13 +37,6 @@ Cybersecurity graduate based in Saudi Arabia with hands-on experience in **SIEM 
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B%20(Jun%202025)-FF0000?style=for-the-badge&logo=comptia&logoColor=white)
 ![eJPT](https://img.shields.io/badge/INE-eJPT%20(Jul%202025)-4B275F?style=for-the-badge&logo=hackaday&logoColor=white)
 
-### 🎯 In Progress
-![CRTA](https://img.shields.io/badge/Pentester%20Academy-CRTA-orange?style=for-the-badge&logo=security&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Certification-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-### 📅 Planned
-![SC-200](https://img.shields.io/badge/Microsoft-SC--200-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-
 </div>
 
 ---
@@ -74,6 +67,19 @@ A HIPAA-aligned app that automates the clinical billing pipeline end to end: aud
 | Storage | S3 with KMS-only upload policy, presigned URLs, blocked public access |
 | Edge / Deploy | Railway behind Cloudflare WAF, DNS proxying, and DDoS protection |
 | Error Handling | Secure, non-leaking error responses; Zod validation at every boundary |
+
+### 🛰️ [Wazuh SOC Homelab](https://github.com/hpppm/wazuh-soc-homelab-) (Personal Lab, Dec 2026)
+
+![Wazuh](https://img.shields.io/badge/Wazuh-5.0-005571?style=flat-square)
+![Ubuntu](https://img.shields.io/badge/Ubuntu%20Server-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows%20Endpoint-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+A SOC home lab built to practice Level 1 analyst work: collecting endpoint logs in a SIEM, investigating alerts and writing up the results.
+
+- Deployed a **Wazuh SIEM** on Ubuntu Server in VirtualBox and enrolled a Windows endpoint
+- Generated failed logon and local account creation and deletion events, then investigated each alert
+- Wrote investigation notes and documented setup problems and their fixes
 
 ### 🛡️ Fullsoft Cybersecurity Series (Academic Project, Jan – May 2025)
 
@@ -177,15 +183,8 @@ A HIPAA-aligned app that automates the clinical billing pipeline end to end: aud
 
 ### 🔎 SOC Labs
 
-#### 🛰️ [Wazuh SOC Homelab](https://github.com/hpppm/wazuh-soc-homelab-) (Dec 2026)
-
-![Wazuh](https://img.shields.io/badge/Wazuh-5.0-005571?style=flat-square)
-![Ubuntu](https://img.shields.io/badge/Ubuntu%20Server-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-
-- Deployed a **Wazuh SIEM** on Ubuntu Server in VirtualBox and enrolled a Windows endpoint
-- Generated and investigated failed logon and local account creation and deletion events
-- Wrote investigation notes and documented setup problems and fixes
+#### 🛰️ [Wazuh SOC Homelab](https://github.com/hpppm/wazuh-soc-homelab-)
+Wazuh SIEM on Ubuntu Server with a Windows endpoint, investigating failed logon and account events. Details in Featured Projects above.
 
 ### ☁️ Cloud & Automation Labs
 
@@ -217,8 +216,7 @@ Linux scale sets managed with Azure CLI and accessed securely through Azure Bast
 ```python
 current_focus = {
     "target_role": "SOC Analyst (Level 1)",
-    "certifications": ["CRTA", "AWS certification", "Microsoft SC-200 (planned)"],
-    "soc_and_siem": ["Wazuh homelab", "Splunk investigations", "Alert triage", "Phishing analysis", "MITRE ATT&CK"],
+    "soc_and_siem": ["Wazuh SIEM", "Splunk", "Alert triage and escalation", "Incident response (NIST)"],
     "pentesting": ["Web app security", "CTFs", "JWT abuse", "API enumeration"],
     "cloud_security": ["AWS security services", "Azure networking", "Cloudflare WAF", "Terraform"],
 }
