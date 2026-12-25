@@ -70,6 +70,16 @@ Was Live at **[revclear.tech](https://revclear.tech)**, with the **[source code 
 | CI/CD Security | GitHub Actions: `npm audit`, `tsc`, Jest, Semgrep SAST on every PR |
 | Error Handling | Secure, non-leaking error responses; Zod validation at every boundary |
 
+### 🔎 [Wazuh SOC Homelab](https://github.com/hpppm/wazuh-soc-homelab-) (Personal Lab, Dec 2026)
+
+![Wazuh](https://img.shields.io/badge/Wazuh-5.0-005571?style=flat-square)
+![Ubuntu](https://img.shields.io/badge/Ubuntu%20Server-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+
+- Deployed a **Wazuh SIEM** on Ubuntu Server in VirtualBox and enrolled a Windows endpoint
+- Generated and investigated failed logon and local account creation and deletion events
+- Wrote investigation notes and documented setup problems and fixes
+
 ### 🛡️ Fullsoft Cybersecurity Series (Academic Project, Jan – May 2025)
 
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
@@ -98,6 +108,7 @@ Was Live at **[revclear.tech](https://revclear.tech)**, with the **[source code 
 ![Kali](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![Semgrep](https://img.shields.io/badge/Semgrep-1B2A33?style=flat-square&logo=semgrep&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square)
 
 - Web app penetration testing: SQLi, XSS, CSRF, auth bypass, JWT abuse
 - Bug bounty, OSINT, API attack surface enumeration (Arjun, Burp Suite)
@@ -197,7 +208,7 @@ Linux scale sets managed with Azure CLI and accessed securely through Azure Bast
 ```python
 current_focus = {
     "certifications": ["CRTA", "AWS Certified AI Practitioner"],
-    "soc_and_siem": ["Splunk detections", "Incident response (NIST)"],
+    "soc_and_siem": ["Wazuh homelab", "Splunk detections", "Incident response (NIST)"],
     "pentesting": ["Web app security", "CTFs", "JWT abuse", "API enumeration"],
     "cloud_security": ["AWS security services", "Cloudflare WAF", "Terraform"],
 }
